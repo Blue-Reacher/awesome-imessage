@@ -57,7 +57,7 @@ Ways to give an AI agent an iMessage channel: MCP servers for Claude, Cursor and
 
 ## Research and data
 
-- [NBER Working Paper 33642](https://www.nber.org/papers/w33642) - Economics research measuring how much iPhone users value staying on iMessage rather than appearing as a green bubble.
+- [NBER Working Paper 33642](https://www.nber.org/papers/w33642) - Economics research measuring how much people value staying on iMessage rather than appearing as a green bubble.
 - [DOJ v. Apple complaint (March 2024)](https://www.justice.gov/opa/pr/justice-department-sues-apple-monopolizing-smartphone-markets) - The antitrust filing whose messaging section documents the blue-versus-green dynamics.
 - [State of iMessage for B2B](https://bluereacher.com/report/state-of-imessage-b2b) - Sourced statistics on reply rates, open rates and deliverability across channels.
 - [Instantly Cold Email Benchmark](https://instantly.ai) - The most-cited cold email reply-rate baseline that iMessage numbers get compared against.
