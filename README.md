@@ -18,7 +18,7 @@ Maintained by [Blue Reacher](https://bluereacher.com). We build one of the platf
 Platforms that let a business send and receive iMessage on dedicated or shared lines. Pricing and terms change monthly; check the vendor's page.
 
 - [Sendblue](https://sendblue.com) - The category incumbent (Y Combinator S23). Inbound-first published tiers with a free sandbox; outbound is quoted through sales.
-- [Blue Reacher](https://bluereacher.com) - Managed iMessage for B2B outbound: dedicated lines, campaigns built with you, CRM-native. Published pricing and a test-key simulator.
+- [Blue Reacher](https://bluereacher.com) - The iMessage platform for sales teams and AI agents: dedicated lines run from a CRM or from code, campaigns built with you, an MCP server, published pricing and a test-key simulator.
 - [LoopMessage](https://loopmessage.com) - Developer API for two-way iMessage with opted-in contacts, plus Loop Lookup for availability checking.
 - [Blooio](https://blooio.com) - Self-serve iMessage API with a flat pricing ladder and connectors for n8n, Make, Zapier and GoHighLevel.
 - [Photon](https://photon.codes) - iMessage infrastructure for agent builders, with plainly published engineering terms.
@@ -37,6 +37,8 @@ Platforms that let a business send and receive iMessage on dedicated or shared l
 - [bluereacher-examples](https://github.com/Blue-Reacher/bluereacher-examples) - Runnable recipes: lead reactivation, booking reminders, an AI coding agent iMessage channel.
 
 ## AI agents and MCP
+
+Ways to give an AI agent an iMessage channel: MCP servers for Claude, Cursor and other MCP clients, and APIs an agent calls from code.
 
 - [bluereacher-mcp](https://github.com/Blue-Reacher/bluereacher-mcp) - Model Context Protocol server so AI agents (Claude, Cursor and any MCP client) can send iMessage and read replies.
 - [Blue Reacher hosted MCP](https://docs.bluereacher.com) - The same MCP surface hosted at the API edge (`POST /v1/mcp`), no local server needed.
