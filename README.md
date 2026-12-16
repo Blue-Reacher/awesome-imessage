@@ -27,6 +27,7 @@ Platforms that let a business send and receive iMessage on dedicated or shared l
 - [Project Blue](https://tryprojectblue.com) - White-glove iMessage for GoHighLevel agencies, with sub-account reselling.
 - [Linq](https://linqapp.com) - iMessage API for AI assistant companies, alongside the Linq Blue sales product.
 - [Miss Blue](https://missblue.dev) - Shared team inbox plus an iMessage API.
+- [Keiki](https://onkeiki.com/imessage-api) - iMessage API and infrastructure for conversational agents, with a shared inbox for human handoff.
 
 ## Developer SDKs and clients
 
